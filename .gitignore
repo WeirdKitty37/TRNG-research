@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# C / C++
+*.o
+*.obj
+*.exe
+*.out
+*.app
+*.dSYM/
+build/
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
