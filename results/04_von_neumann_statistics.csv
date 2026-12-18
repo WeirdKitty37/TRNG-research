@@ -1,0 +1,3 @@
+"Run","Input_Bits","Input_Pairs","Accepted_Pairs","Discarded_Pairs","Output_Bits","Zeros","Ones","Output_Ones_Proportion","Extraction_Efficiency","Pair_Acceptance_Rate"
+"Run_1",1e+05,50000,24984,25016,24984,12482,12502,0.500400256163945,0.24984,0.49968
+"Run_2",1e+05,50000,24668,25332,24668,12499,12169,0.493311172369061,0.24668,0.49336
