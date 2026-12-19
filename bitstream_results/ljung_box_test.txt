@@ -1,0 +1,6 @@
+
+	Box-Ljung test
+
+data:  x
+X-squared = 109.94, df = 100, p-value = 0.2334
+

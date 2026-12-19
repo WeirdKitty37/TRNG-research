@@ -1,0 +1,38 @@
+TRNG BITSTREAM ANALYSIS
+=======================
+Dataset: dataset_001.txt
+Total bits: 10024000
+
+BIT DISTRIBUTION
+Zeros: 5016152
+Ones: 5007848
+Zero proportion: 0.500414205905826
+One proportion: 0.499585794094174
+Binomial p-value: 0.00872887631529734
+
+PAIR FREQUENCIES
+  Pair   Count Proportion Percentage
+1   00 2510644  0.2504633   25.04633
+2   01 2505508  0.2499509   24.99509
+3   10 2505508  0.2499509   24.99509
+4   11 2502339  0.2496348   24.96348
+Pair independence p-value: 0.535849101158026
+
+AUTOCORRELATION
+Lag-1: 0.000195542752989892
+Maximum absolute ACF: 0.000804181935722697
+95% approximate bound: 0.000619063989797248
+
+RUNS TEST
+Observed runs: 5011017
+Expected runs: 5011997.56043416
+Z-score: -0.619418470887967
+P-value: 0.535640716057216
+
+LJUNG-BOX TEST
+
+	Box-Ljung test
+
+data:  x
+X-squared = 109.94, df = 100, p-value = 0.2334
+
